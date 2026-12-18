@@ -10,7 +10,7 @@ window.SOFTWARE_CONFIG = {
   repositories: [
     {
       name: "DD Player",
-      repo: "DD-Player",
+      repo: "software-storage",
       category: "windows",
       description: "Trình phát IPTV dành cho Windows.",
       icon: "▶"
