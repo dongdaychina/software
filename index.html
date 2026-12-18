@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Dongdaychina Software Center - Kho tải phần mềm chính thức.">
+  <title>Dongdaychina Software Center</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Dongdaychina Software Center">
+      <span class="brand-mark">D<span>·</span></span>
+      <span class="brand-copy"><b>DONGDAYCHINA</b><small>SOFTWARE CENTER</small></span>
+    </a>
+    <nav><a href="#apps">Phần mềm</a><a href="#about">Giới thiệu</a><a class="github-link" id="githubLink" href="https://github.com/dongdaychina" target="_blank" rel="noopener">GitHub ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> KHO PHẦN MỀM CHÍNH THỨC</div>
+        <h1>Tải phần mềm.<br><span>Đơn giản hơn.</span></h1>
+        <p>Khám phá và tải các ứng dụng do Dongdaychina phát hành. Nhanh chóng, rõ ràng và luôn có thông tin phiên bản mới nhất.</p>
+        <a class="primary-btn" href="#apps">Khám phá phần mềm <span>↓</span></a>
+        <div class="hero-meta"><span>✦ Dễ sử dụng</span><span>✦ Cập nhật phiên bản</span><span>✦ Tải trực tiếp</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb"></div><div class="glass-card card-back"><span class="mini-icon">⬡</span><i></i><i></i><i></i></div>
+        <div class="glass-card card-front"><div class="app-logo">D<span>▶</span></div><b>Software library</b><small>YOUR APPS, ONE PLACE</small><div class="fake-progress"><i></i></div></div>
+        <div class="float-tag tag-one">✦ Releases mới</div><div class="float-tag tag-two">↓ Download</div>
+      </div>
+    </section>
+
+    <section class="apps-section" id="apps">
+      <div class="section-heading">
+        <div><div class="eyebrow">THƯ VIỆN ỨNG DỤNG</div><h2>Phần mềm của chúng tôi</h2><p>Chọn ứng dụng và tải phiên bản phù hợp với thiết bị của bạn.</p></div>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm phần mềm..." aria-label="Tìm phần mềm"></div>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="all">Tất cả</button>
+        <button class="filter" data-filter="windows">Windows</button>
+        <button class="filter" data-filter="android">Android</button>
+        <button class="filter" data-filter="tools">Tiện ích</button>
+      </div>
+      <div id="status" class="status"><span class="spinner"></span> Đang tải danh sách phần mềm...</div>
+      <div id="appGrid" class="app-grid"></div>
+      <div class="github-note" id="githubNote">Danh sách phiên bản được lấy từ GitHub Releases.</div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-icon">✓</div><div><h3>Tải từ nguồn phát hành</h3><p>Các nút tải sẽ dẫn đến tệp đính kèm trong GitHub Releases của nhà phát hành. Hãy kiểm tra tên tệp và phiên bản trước khi cài đặt.</p></div>
+      <a id="releasesLink" href="https://github.com/dongdaychina?tab=repositories" target="_blank" rel="noopener">Xem trên GitHub ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="./">DONGDAYCHINA</a><span>© <span id="year"></span> Dongdaychina. All rights reserved.</span><span>Powered by GitHub Pages</span></footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
